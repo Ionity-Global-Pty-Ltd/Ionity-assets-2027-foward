@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Apps">
+  <defs>
+    <radialGradient id="g-apps" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#33C6FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#050C1A" stop-opacity="0.96"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g-apps)" stroke="#33C6FF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(12 12) scale(1.6667)" fill="none" stroke="#33C6FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>
+  </g>
+</svg>

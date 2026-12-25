@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" data-ionity-ai="1.0">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>.ionity.ai — icons</title>
+<meta name="generator" content="Sky AIOS living-file 1.0 (Ionity Fusion ionity.ai/1.0 compatible)"/>
+<meta name="ionity-ai:schema" content="ionity.ai/1.0"/>
+<meta name="ionity-ai:workspace" content="sky-os"/>
+<meta name="ionity-ai:folder" content="gui/sky-shell/assets/icons"/>
+<meta name="ionity-ai:updated" content="2026-12-25T20:10:43.186+02:00"/>
+<style>
+:root{--navy:#07142d;--blue:#1a58a6;--blue2:#5746e3;--sky:#00b39c;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--bg:#f6f8fb;--card:#ffffff;--soft:#eff6ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#ffffff 0%,#f3f4f8 42%,#e8f1ff 100%);color:var(--ink);font:15px/1.62 "Roboto","Segoe UI Variable Text","Segoe UI",Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh}
+a{color:var(--blue);text-decoration:none}
+.wrap{max-width:1020px;margin:0 auto;padding:36px 26px 64px}
+.hero{background:linear-gradient(135deg,#07142d 0%,#0d2d66 56%,#5746e3 100%);color:#fff;border-radius:22px;padding:30px 32px;position:relative;overflow:hidden;box-shadow:0 18px 40px -24px rgba(7,20,45,.55)}
+.hero:after{content:"";position:absolute;right:-70px;top:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(0,179,156,.42),rgba(0,179,156,0) 68%)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#bfdbfe;margin-bottom:10px}
+.dot{width:7px;height:7px;border-radius:50%;background:#00b39c;box-shadow:0 0 0 4px rgba(0,179,156,.22)}
+h1{margin:0 0 6px;font-size:29px;line-height:1.18;letter-spacing:-.02em;font-weight:680}
+.sub{color:#cbd5e1;font-size:13.5px;margin:0 0 18px;max-width:700px}
+.meta{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:5px 11px;font-size:12px;color:#e2e8f0}
+section{margin-top:26px}
+h2{font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:700}
+.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.wrap{padding:20px 14px 44px}.hero{padding:24px 20px}h1{font-size:23px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 8px 24px -22px rgba(15,23,42,.35)}
+.card h3{margin:0 0 8px;font-size:14px;letter-spacing:-.01em}
+.card p{margin:0;color:#334155;font-size:13.5px}
+.stat{display:flex;gap:22px;flex-wrap:wrap;margin-top:4px}
+.stat b{display:block;font-size:22px;letter-spacing:-.02em;color:var(--navy);line-height:1.2}
+.stat span{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pill{font-size:11.5px;font-weight:600;padding:4px 9px;border-radius:999px;background:var(--soft);color:var(--blue);border:1px solid #dbeafe}
+.pill.gray{background:#f1f5f9;color:#475569;border-color:#e2e8f0}
+.feed{display:flex;flex-direction:column;gap:12px}
+.entry{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 8px 24px -24px rgba(15,23,42,.35)}
+.entry-head{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap}
+.seq{flex:none;font:600 11px/1 ui-monospace,"Cascadia Code",Consolas,monospace;color:var(--blue);background:var(--soft);border:1px solid #dbeafe;border-radius:8px;padding:6px 7px;margin-top:1px}
+.entry-title{margin:0;font-size:15.5px;line-height:1.35;letter-spacing:-.01em;flex:1;min-width:200px}
+.kind{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:6px;background:#f1f5f9;color:#475569}
+.kind.index,.kind.chat,.kind.agent,.kind.rag,.kind.spec,.kind.adr,.kind.poc,.kind.policy,.kind.skill{background:#eff6ff;color:#1d4ed8}
+.kind.files,.kind.workspace,.kind.genesis,.kind.build,.kind.docs,.kind.tool{background:#ecfdf5;color:#047857}
+.kind.memory,.kind.mcp,.kind.skill,.kind.legal,.kind.licence{background:#f5f3ff;color:#6d28d9}
+.entry-meta{font-size:12px;color:var(--muted);margin:5px 0 0;width:100%;display:flex;flex-wrap:wrap;gap:4px 12px}
+.entry-summary{margin:10px 0 0;color:#1e293b;font-size:14px}
+.details{margin-top:10px;padding:11px 13px;background:#f8fafc;border:1px solid #eef2f7;border-radius:10px;color:#334155;font-size:13px;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.files{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.hash{font:11px/1.5 ui-monospace,"Cascadia Code",Consolas,monospace;color:#94a3b8;margin-top:10px;word-break:break-all}
+footer{margin-top:30px;color:var(--muted);font-size:12px;text-align:center}
+.brandline{font-weight:650;color:#334155}
+@media print{body{background:#fff}.hero{box-shadow:none}.entry{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<div class="eyebrow"><span class="dot"></span>Sky AIOS · Ionity Fusion compatible folder memory</div>
+<h1>icons</h1>
+<p class="sub">This is an ordinary HTML document saved as <strong>.ionity.ai</strong>. It is the living, append-only memory of this folder: what happened, what is alive now, and who did the work.</p>
+<div class="meta">
+<span class="chip">Append-only</span><span class="chip">1 entries</span><span class="chip">Updated 2026-12-25T20:10:43.186+02:00</span><span class="chip">Created 2026-12-25T20:10:43.186+02:00</span>
+<span class="chip">SHA-256 chain intact</span>
+</div>
+</header>
+<section id="overview">
+<h2>What is alive in this folder</h2>
+<div class="grid">
+<div class="card">
+<h3>Living memory</h3>
+<p>Last activity: 2026-12-25T20:10:43.186+02:00. The hash chain is intact, so every entry below is accounted for.</p>
+<div class="pills"><span class="pill">genesis · 1</span></div>
+</div>
+<div class="card">
+<h3>At a glance</h3>
+<div class="stat">
+<div><b>1</b><span>Log entries</span></div>
+<div><b>1</b><span>Kinds of work</span></div>
+<div><b>0</b><span>Recent files</span></div>
+</div>
+<div class="pills"><span class="pill gray">#genesis</span></div>
+</div>
+</div>
+</section>
+<section id="log">
+<h2>Append-only log · newest first</h2>
+<div class="feed">
+<article class="entry" id="e-000001" data-seq="1" data-kind="genesis">
+<div class="entry-head">
+<span class="seq">#0001</span>
+<h3 class="entry-title">Folder joined the Ionity ecosystem</h3>
+<span class="kind genesis">genesis</span>
+</div>
+<div class="entry-meta">
+<span>2026-12-25T20:10:43.186+02:00</span><span>aedi on sky-aios</span><span>client sky-aios-livi</span>
+</div>
+<p class="entry-summary">Sky AIOS created this append-only folder note. It records decisions, changes, files and context so the AI can recall what happened here.</p>
+<div class="details">Folder: E:\AiOS\Sky\OS\gui\sky-shell\assets\icons<br/>Workspace: sky-os<br/>Folder (workspace-relative): gui/sky-shell/assets/icons<br/>Created by Sky AIOS living_file.py. Entries are append-only and hash-chained; format ionity.ai/1.0 compatible with Ionity Fusion.</div>
+<div class="files"><span class="pill gray">#genesis</span></div>
+<div class="hash">hash ecc1575d696882aeedf005cdee2ecd9d9172a18611ab2e44b32ec23653ca8929 · prev GENESIS</div>
+</article>
+</div>
+</section>
+<footer>
+<div class="brandline">Sky AIOS · .ionity.ai is plain HTML that opens in any browser · ionity.ai/1.0</div>
+<div>Policy 986 AED · Licence AED 900 · Generated 2026-12-25T20:10:43.186+02:00 · This log is append-only; entries are never removed.</div>
+</footer>
+</div>
+<script type="application/json" id="ionity-ai-state">{"schema":"ionity.ai/1.0","workspace":"sky-os","folder":"gui/sky-shell/assets/icons","created_at":"2026-12-25T20:10:43.186+02:00","updated_at":"2026-12-25T20:10:43.186+02:00","entries":[{"seq":1,"timestamp":"2026-12-25T20:10:43.186+02:00","kind":"genesis","title":"Folder joined the Ionity ecosystem","summary":"Sky AIOS created this append-only folder note. It records decisions, changes, files and context so the AI can recall what happened here.","details":"Folder: E:\\AiOS\\Sky\\OS\\gui\\sky-shell\\assets\\icons\nWorkspace: sky-os\nFolder (workspace-relative): gui/sky-shell/assets/icons\nCreated by Sky AIOS living_file.py. Entries are append-only and hash-chained; format ionity.ai/1.0 compatible with Ionity Fusion.","files":[],"tags":["genesis"],"actor":{"client_id":"sky-aios-living-0001","device_id":"sky-aios-repo","hostname":"sky-aios","username":"aedi","locale":"en-ZA","timezone":"Africa/Johannesburg","geo":null},"workspace":"sky-os","folder":"gui/sky-shell/assets/icons","prev_hash":"GENESIS","hash":"ecc1575d696882aeedf005cdee2ecd9d9172a18611ab2e44b32ec23653ca8929"}]}</script>
+</body>
+</html>

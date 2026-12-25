@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Sky-Overwatch">
+  <defs>
+    <radialGradient id="g-overwatch" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#4DE6B0" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#050C1A" stop-opacity="0.96"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g-overwatch)" stroke="#4DE6B0" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(12 12) scale(1.6667)" fill="none" stroke="#4DE6B0" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3 5 5.8v5.7c0 4.1 2.8 7.5 7 9 4.2-1.5 7-4.9 7-9V5.8L12 3Z"/><path d="m9 12 2.2 2.2 4-4.1"/>
+  </g>
+</svg>

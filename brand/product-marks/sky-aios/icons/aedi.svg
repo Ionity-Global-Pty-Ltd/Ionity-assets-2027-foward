@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AEDi 9 (Sky-Ai)">
+  <defs>
+    <radialGradient id="g-aedi" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFAA33" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#050C1A" stop-opacity="0.96"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g-aedi)" stroke="#FFAA33" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(12 12) scale(1.6667)" fill="none" stroke="#FFAA33" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3.8 13.4 7.4 17 8.8l-3.6 1.4L12 14.2l-1.4-4-3.6-1.4 3.6-1.4L12 3.8Z"/><path d="M18.2 13.4l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7.7-1.6Z"/><circle cx="6.4" cy="16.4" r="1.4"/>
+  </g>
+</svg>

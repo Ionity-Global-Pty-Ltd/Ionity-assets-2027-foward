@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Network &amp; MCP">
+  <defs>
+    <radialGradient id="g-network" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#45B2FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#050C1A" stop-opacity="0.96"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g-network)" stroke="#45B2FF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(12 12) scale(1.6667)" fill="none" stroke="#45B2FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="3.4" ry="8"/><path d="M4 12h16M5.5 8.2h13M5.5 15.8h13"/>
+  </g>
+</svg>

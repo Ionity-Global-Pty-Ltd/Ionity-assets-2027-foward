@@ -1,0 +1,87 @@
+{
+  "brand": "Ionity Global (Pty) Ltd \u2014 Sky AIOS",
+  "license": "Policy 986 AED v7.3.1 \u00b7 License AED 900 \u00b7 All Rights Reserved",
+  "tagline": "Building Tomorrow, Today. Proudly South African.",
+  "website": "https://www.ionity.co.za",
+  "contact": "ai@ionity.today",
+  "phone": "+27 646 999 877",
+  "icons": [
+    {
+      "name": "mainframe",
+      "title": "Mainframe",
+      "file": "icons/mainframe.svg",
+      "color": "#00D2FF",
+      "sha256": "a01f0ad027de070a974d88e0a4801bfd5ef5318cbbcac7909088faab38124831"
+    },
+    {
+      "name": "overwatch",
+      "title": "Sky-Overwatch",
+      "file": "icons/overwatch.svg",
+      "color": "#4DE6B0",
+      "sha256": "88263a5bf6bc9c831ebddfff1e6fb5fdf07258fe2f8327e057cec4c42deea0d3"
+    },
+    {
+      "name": "apps",
+      "title": "Apps",
+      "file": "icons/apps.svg",
+      "color": "#33C6FF",
+      "sha256": "17e494526a540838a41ce8c19678070efc58a9ba0a1b8a4bbb5b3f2e81fc5e51"
+    },
+    {
+      "name": "aedi",
+      "title": "AEDi 9 (Sky-Ai)",
+      "file": "icons/aedi.svg",
+      "color": "#FFAA33",
+      "sha256": "04fbded577425b4aace313f2f49dd6434731a314c4539c7f55790b5f1133734b"
+    },
+    {
+      "name": "memory",
+      "title": "Memory & RAG",
+      "file": "icons/memory.svg",
+      "color": "#00D2FF",
+      "sha256": "a796f71973fd92b3c2575005ad9b7cdd05a49f21a296e5dea77e95a7fb89afe8"
+    },
+    {
+      "name": "network",
+      "title": "Network & MCP",
+      "file": "icons/network.svg",
+      "color": "#45B2FF",
+      "sha256": "aa2292b7596b173e65bd2023f2a4cf75c4c815c3c9791ea785f20957aa29ad23"
+    },
+    {
+      "name": "updates",
+      "title": "Updates & Policy",
+      "file": "icons/updates.svg",
+      "color": "#64D2FF",
+      "sha256": "776564d556857b84dc3fd60b76c29f55701309fc2b36b01c00e3fe3242540e13"
+    },
+    {
+      "name": "neumathway",
+      "title": "NeuMathway GAT",
+      "file": "icons/neumathway.svg",
+      "color": "#00E5FF",
+      "sha256": "450ef42eafabb461710941b38156b4f5c725addeb7e43795d51dba2a7732fed3"
+    },
+    {
+      "name": "sky-icon-192",
+      "title": "Sky AIOS App Icon 192x192",
+      "file": "icons/sky-icon-192.png",
+      "size": "192x192",
+      "sha256": "4905db85dd0fdce0dafea313fb1e01aeef00f31cb531100035f3f3288d6e505b"
+    },
+    {
+      "name": "sky-icon-512",
+      "title": "Sky AIOS App Icon 512x512",
+      "file": "icons/sky-icon-512.png",
+      "size": "512x512",
+      "sha256": "4044d2f490842106af3f33cc48264828a6b5464a7799057fc2112afe9516954a"
+    },
+    {
+      "name": "apple-touch-icon",
+      "title": "Sky AIOS App Icon 180x180",
+      "file": "icons/apple-touch-icon.png",
+      "size": "180x180",
+      "sha256": "3b401bd2962c38511cade6629bb2bc5509e49806e43a09fdbb41cec60ecc3022"
+    }
+  ]
+}
