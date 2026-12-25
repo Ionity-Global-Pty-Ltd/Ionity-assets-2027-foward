@@ -1,0 +1,212 @@
+{
+  "$schema": "https://ionity.co.za/schemas/asset-pack.v1.json",
+  "name": "ProGramerly web brand pack",
+  "version": "1.0.0",
+  "product": "ProGramerly",
+  "owner": "Ionity Global (Pty) Ltd",
+  "policy": "Policy 986 AED",
+  "website": "https://www.ionity.co.za/",
+  "productPage": "https://ionity.digital/",
+  "contact": "ai@ionity.today",
+  "phone": "+27 646 999 877",
+  "updated": "2026-12-25",
+  "license": {
+    "brand": "Ionity brand assets (name, logos, node mark) remain the exclusive property of Ionity Global (Pty) Ltd. Use is licensed for Ionity products and approved partner material only.",
+    "product": "CC BY-NC-SA 4.0 under Policy 986 AED; commercial use covered by the AED 900 Hardware and Software licence.",
+    "code": "MIT where stated; third-party components keep their own licences (for example MIT)."
+  },
+  "textureSource": "Official Ionity orbital node mark (index.ionity.co.za) rendered over the Ionity dark gradient #070b10 -> #0b1a2b.",
+  "icons": [
+    {
+      "file": "icons/favicon-16.png",
+      "width": 16,
+      "height": 16,
+      "purpose": "Favicon, browser tab (low DPI)",
+      "density": "1x",
+      "bytes": 589
+    },
+    {
+      "file": "icons/favicon-32.png",
+      "width": 32,
+      "height": 32,
+      "purpose": "Favicon, browser tab / taskbar (standard)",
+      "density": "1x-2x",
+      "bytes": 1729
+    },
+    {
+      "file": "icons/favicon-48.png",
+      "width": 48,
+      "height": 48,
+      "purpose": "Favicon, Windows desktop shortcut",
+      "density": "1.5x",
+      "bytes": 3348
+    },
+    {
+      "file": "icons/icon-120.png",
+      "width": 120,
+      "height": 120,
+      "purpose": "iPhone home screen (legacy 2x)",
+      "density": "2x",
+      "bytes": 14856
+    },
+    {
+      "file": "icons/icon-152.png",
+      "width": 152,
+      "height": 152,
+      "purpose": "iPad / iPad mini home screen",
+      "density": "2x",
+      "bytes": 21595
+    },
+    {
+      "file": "icons/icon-167.png",
+      "width": 167,
+      "height": 167,
+      "purpose": "iPad Pro home screen",
+      "density": "2x",
+      "bytes": 25030
+    },
+    {
+      "file": "icons/apple-touch-icon.png",
+      "width": 180,
+      "height": 180,
+      "purpose": "iPhone home screen / Safari touch icon",
+      "density": "3x",
+      "bytes": 27819
+    },
+    {
+      "file": "icons/icon-192.png",
+      "width": 192,
+      "height": 192,
+      "purpose": "PWA manifest icon (Android, Chrome)",
+      "density": "2x",
+      "bytes": 31306
+    },
+    {
+      "file": "icons/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "purpose": "PWA manifest icon, splash, store listing",
+      "density": "any",
+      "bytes": 152974
+    },
+    {
+      "file": "icons/icon-maskable-512.png",
+      "width": 512,
+      "height": 512,
+      "purpose": "PWA maskable icon (safe zone: central 80%)",
+      "density": "maskable",
+      "bytes": 158104
+    }
+  ],
+  "logos": [
+    {
+      "file": "logos/ionity-node-mark.svg",
+      "width": null,
+      "height": null,
+      "purpose": "Official orbital node mark - app icon source and topbar mark",
+      "bytes": 1186
+    },
+    {
+      "file": "logos/ionity-wordmark.png",
+      "width": 480,
+      "height": 144,
+      "purpose": "Official IONITY wordmark (dark backgrounds, footer, corner mark)",
+      "bytes": 39422
+    },
+    {
+      "file": "logos/ionity-wordmark-glow.png",
+      "width": 480,
+      "height": 144,
+      "purpose": "Official IONITY wordmark with glow",
+      "bytes": 42515
+    },
+    {
+      "file": "logos/ionity-social-card.png",
+      "width": 1200,
+      "height": 630,
+      "purpose": "Ionity Global social card 1200x630 (master brand reference)",
+      "bytes": 119561
+    }
+  ],
+  "social": {
+    "file": "og/programerly-card.png",
+    "width": 1200,
+    "height": 630,
+    "purpose": "Open Graph / Twitter card 1200x630",
+    "bytes": 169212
+  },
+  "manifest": {
+    "file": "site.webmanifest",
+    "note": "PWA manifest; start_url /, theme #0b1218, maskable icon included."
+  },
+  "deviceMap": {
+    "cssTokens": {
+      "--ico-xs": "16px",
+      "--ico-sm": "20px",
+      "--ico-md": "26px (24px <=760px)",
+      "--ico-lg": "34px",
+      "--ico-xl": "44px",
+      "--tap": "44px"
+    },
+    "viewports": [
+      {
+        "device": "Small phone",
+        "css": "320x568",
+        "dpr": 2,
+        "icon": "favicon-32 / apple-touch-icon"
+      },
+      {
+        "device": "Android (Galaxy S23, Pixel 7)",
+        "css": "360x780 - 412x915",
+        "dpr": -0.3999999999999999,
+        "icon": "icon-192 / maskable-512"
+      },
+      {
+        "device": "iPhone SE / 15 Pro",
+        "css": "375x667 - 393x852",
+        "dpr": -1,
+        "icon": "icon-120 / apple-touch-icon"
+      },
+      {
+        "device": "iPad mini / Pro",
+        "css": "744x1133 - 1024x1366",
+        "dpr": 2,
+        "icon": "icon-152 / icon-167"
+      },
+      {
+        "device": "Laptop / desktop",
+        "css": "1280x800 - 1920x1080+",
+        "dpr": -1,
+        "icon": "favicon-32 / icon-512"
+      }
+    ],
+    "breakpoints": {
+      "phone": "<=760px",
+      "smallPhone": "<=480px / <=360px",
+      "tablet": "761-1180px",
+      "desktop": ">1180px"
+    },
+    "iconFitment": "All icons use the same mark with 10-14% padding; maskable uses 10% padding inside the central safe zone. UI glyphs share --ico-md across tool, OS and flow surfaces."
+  },
+  "files": [
+    "icons/favicon-16.png",
+    "icons/favicon-32.png",
+    "icons/favicon-48.png",
+    "icons/icon-120.png",
+    "icons/icon-152.png",
+    "icons/icon-167.png",
+    "icons/apple-touch-icon.png",
+    "icons/icon-192.png",
+    "icons/icon-512.png",
+    "icons/icon-maskable-512.png",
+    "logos/ionity-node-mark.svg",
+    "logos/ionity-wordmark.png",
+    "logos/ionity-wordmark-glow.png",
+    "logos/ionity-social-card.png",
+    "og/programerly-card.png",
+    "site.webmanifest",
+    "ASSET-MANIFEST.json",
+    "README.md",
+    "LICENSE.md"
+  ]
+}
